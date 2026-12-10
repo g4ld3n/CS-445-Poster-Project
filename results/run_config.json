@@ -1,0 +1,19 @@
+{
+  "data_dir": "data",
+  "output_dir": "results",
+  "epochs": 2,
+  "batch_size": 128,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "calibration_sizes": [
+    100,
+    500
+  ],
+  "repeats": 2,
+  "seed": 42,
+  "num_workers": 2,
+  "train_limit": 2000,
+  "device": "auto",
+  "temperature_steps": 100,
+  "device_used": "cpu"
+}
