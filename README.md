@@ -6,6 +6,9 @@ Neural networks often make accurate predictions, but as we learned, their confid
 
 This experiment will involve training a CNN on CIFAR-10 and applying temperature scaling using validation datasets of different sizes (i.e. 100, 200, 500, 1000, 5000). Gradient descent will be used to determine the optimal temperature for each dataset size. Resulting models will be evaluated on a separate testing set using Expected Calibration Error (ECE). The goal is to determine how much calibration data is necessary to produce reliable confidence estimates and whether using additional data continues to improve calibration.
 
+### AI Usage
+Used ChatGPT to generate code and find sources for the annotated bibliography, as well as create the visual design for the poster.
+
 ## How to Run the Code
 
 ### Setup
@@ -16,3 +19,5 @@ python dataset.py
 
 ### How to Run
 Navigate to the folder where dataset.py is located, then run python dataset.py.
+For the full experiment run:
+python experiment.py --epochs 20 --calibration-sizes 100 200 500 1000 5000 --repeats 5 --seed 42 --output-dir results_repro
